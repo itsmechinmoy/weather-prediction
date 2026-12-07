@@ -493,7 +493,23 @@ const CITIES_DB = [
   { name: "Agartala", state: "Tripura", lat: 23.8315, lon: 91.2868 },
   { name: "Thiruvananthapuram", state: "Kerala", lat: 8.5241, lon: 76.9366 },
   { name: "Port Blair", state: "Andaman and Nicobar Islands", lat: 11.6233, lon: 92.7265 },
-  { name: "Kavaratti", state: "Lakshadweep", lat: 10.5667, lon: 72.6417 }
+  { name: "Kavaratti", state: "Lakshadweep", lat: 10.5667, lon: 72.6417 },
+  { name: "Agatti", state: "Lakshadweep", lat: 10.8550, lon: 72.1920 },
+  { name: "Andrott", state: "Lakshadweep", lat: 10.8180, lon: 73.6790 },
+  { name: "Minicoy", state: "Lakshadweep", lat: 8.2830, lon: 73.0500 },
+  { name: "Kadmat", state: "Lakshadweep", lat: 11.2160, lon: 72.7730 },
+  { name: "Kalpeni", state: "Lakshadweep", lat: 10.0750, lon: 73.6450 }
+];
+
+const ISLAND_ANCHORS = [
+  { state: "Lakshadweep", name: "Kavaratti, Lakshadweep", lat: 10.57, lon: 72.64 },
+  { state: "Lakshadweep", name: "Agatti, Lakshadweep", lat: 10.86, lon: 72.19 },
+  { state: "Lakshadweep", name: "Andrott, Lakshadweep", lat: 10.82, lon: 73.68 },
+  { state: "Lakshadweep", name: "Kadmat, Lakshadweep", lat: 11.22, lon: 72.77 },
+  { state: "Lakshadweep", name: "Kalpeni, Lakshadweep", lat: 10.08, lon: 73.65 },
+  { state: "Lakshadweep", name: "Minicoy, Lakshadweep", lat: 8.28, lon: 73.05 },
+  { state: "Andaman and Nicobar Islands", name: "Port Blair, Andaman and Nicobar Islands", lat: 11.62, lon: 92.73 },
+  { state: "Andaman and Nicobar Islands", name: "Car Nicobar, Andaman and Nicobar Islands", lat: 9.15, lon: 92.78 }
 ];
 
 const WMO_LABELS = {
@@ -597,11 +613,28 @@ async function loadBoundaries() {
   }
 }
 
+function getLandAnchor(feature) {
+  const sName = feature.properties.name;
+  const preset = ISLAND_ANCHORS.find(a => a.state === sName);
+  if (preset) return [preset.lon, preset.lat];
+  try {
+    return turf.pointOnFeature(feature).geometry.coordinates;
+  } catch (_) {
+    return turf.centroid(feature).geometry.coordinates;
+  }
+}
+
 async function fetchDirectOpenMeteoGrid() {
   if (!indiaStatesGeojson) return null;
-  const anchors = indiaStatesGeojson.features.map(f => {
-    const c = turf.centroid(f).geometry.coordinates;
-    return { state: f.properties.name, lon: +c[0].toFixed(2), lat: +c[1].toFixed(2) };
+  const anchors = [];
+  indiaStatesGeojson.features.forEach(f => {
+    const sName = f.properties.name;
+    if (sName === "Lakshadweep" || sName === "Andaman and Nicobar Islands") {
+      ISLAND_ANCHORS.filter(a => a.state === sName).forEach(a => anchors.push(a));
+    } else {
+      const c = getLandAnchor(f);
+      anchors.push({ state: sName, name: sName, lon: +c[0].toFixed(2), lat: +c[1].toFixed(2) });
+    }
   });
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${anchors.map(a => a.lat).join(",")}&longitude=${anchors.map(a => a.lon).join(",")}&current=temperature_2m`;
   const res = await fetchWithTimeout(url, 9000);
@@ -612,6 +645,7 @@ async function fetchDirectOpenMeteoGrid() {
     lat: a.lat,
     lon: a.lon,
     state: a.state,
+    label: a.name,
     temp: roundVal(list[i]?.current?.temperature_2m ?? 24.0),
   }));
 }
@@ -658,18 +692,25 @@ async function loadGridHeatmap() {
   if (!points || !points.length) return;
 
   gridLayer = L.layerGroup();
-  const radius = points.length > 200 ? 7.5 : 15;
+  const radius = points.length > 200 ? 7.5 : 13;
   points.forEach(pt => {
     const c = getTempColor(pt.temp);
+    const title = pt.label || pt.state;
+    const isIsland = pt.state === "Lakshadweep" || pt.state === "Andaman and Nicobar Islands";
     L.circleMarker([pt.lat, pt.lon], {
       renderer: canvasRenderer,
-      radius,
-      stroke: false,
+      radius: isIsland ? 9 : radius,
+      stroke: isIsland,
+      color: "#93c5fd",
+      weight: isIsland ? 1.2 : 0,
       fillColor: c,
-      fillOpacity: 0.72,
+      fillOpacity: 0.78,
     })
-      .bindTooltip(`<strong>${pt.state}</strong><br/>${pt.temp}°C (${pt.lat.toFixed(1)}, ${pt.lon.toFixed(1)})`)
-      .on("click", () => fetchAndRenderForecast(pt.lat, pt.lon))
+      .bindTooltip(`<strong>${title}</strong><br/>${pt.temp}°C (${pt.lat.toFixed(2)}, ${pt.lon.toFixed(2)})`)
+      .on("click", e => {
+        L.DomEvent.stopPropagation(e);
+        fetchAndRenderForecast(pt.lat, pt.lon, pt.label || null);
+      })
       .addTo(gridLayer);
   });
   gridLayer.addTo(map);
@@ -705,7 +746,15 @@ async function loadStateAverages() {
     try {
       const direct = await fetchDirectOpenMeteoGrid();
       if (direct) {
-        direct.forEach(d => { stateAvgMap[d.state] = d.temp; });
+        const grouped = {};
+        direct.forEach(d => {
+          grouped[d.state] = grouped[d.state] || [];
+          grouped[d.state].push(d.temp);
+        });
+        Object.keys(grouped).forEach(st => {
+          const arr = grouped[st];
+          stateAvgMap[st] = roundVal(arr.reduce((a, b) => a + b, 0) / arr.length);
+        });
         isLive = true;
         setStatus(true, "Live · Open-Meteo");
       }
@@ -717,7 +766,8 @@ async function loadStateAverages() {
   stateLayer = L.geoJSON(indiaStatesGeojson, {
     style: feature => {
       const sName = feature.properties.name;
-      const avgT = stateAvgMap[sName] ?? roundVal(seasonalClimo(turf.centroid(feature).geometry.coordinates[1], dayOfYear(new Date())));
+      const anchor = getLandAnchor(feature);
+      const avgT = stateAvgMap[sName] ?? roundVal(seasonalClimo(anchor[1], dayOfYear(new Date())));
       const isIslandUT = sName === "Lakshadweep" || sName === "Andaman and Nicobar Islands";
       return {
         fillColor: getTempColor(avgT),
@@ -729,14 +779,15 @@ async function loadStateAverages() {
     },
     onEachFeature: (feature, layer) => {
       const sName = feature.properties.name;
-      const avgT = stateAvgMap[sName] ?? roundVal(seasonalClimo(turf.centroid(feature).geometry.coordinates[1], dayOfYear(new Date())));
+      const anchor = getLandAnchor(feature);
+      const avgT = stateAvgMap[sName] ?? roundVal(seasonalClimo(anchor[1], dayOfYear(new Date())));
       layer.bindTooltip(`<strong>${sName}</strong><br/>Mean Temp: ${avgT}°C`, { sticky: true });
       layer.on({
         mouseover: e => e.target.setStyle({ weight: 2.4, color: "#f8fafc", fillOpacity: 0.92 }),
         mouseout: e => stateLayer.resetStyle(e.target),
-        click: () => {
-          const center = turf.centroid(feature).geometry.coordinates;
-          fetchAndRenderForecast(center[1], center[0], sName);
+        click: e => {
+          L.DomEvent.stopPropagation(e);
+          fetchAndRenderForecast(anchor[1], anchor[0], sName);
         },
       });
     },
@@ -787,6 +838,17 @@ map.on("click", e => {
     const pt = turf.point([lng, lat]);
     const inside = indiaOuterGeojson.features.some(f => turf.booleanPointInPolygon(pt, f));
     if (!inside) {
+      // Snap to nearby Lakshadweep / Andaman islands within ~0.25° (~28 km) so tiny coral islands are easy to click
+      let nearestIsland = null;
+      let bestDist = 0.0625; // 0.25^2
+      ISLAND_ANCHORS.forEach(a => {
+        const d2 = (a.lat - lat) ** 2 + (a.lon - lng) ** 2;
+        if (d2 < bestDist) { bestDist = d2; nearestIsland = a; }
+      });
+      if (nearestIsland) {
+        fetchAndRenderForecast(nearestIsland.lat, nearestIsland.lon, nearestIsland.name);
+        return;
+      }
       if (marker) { map.removeLayer(marker); marker = null; }
       document.getElementById("detail").innerHTML =
         '<p class="method-note" style="color:#f59e0b;">Selected coordinates are outside India. Click inside the highlighted boundary.</p>';
