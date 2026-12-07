@@ -439,6 +439,7 @@
       <button class="chip-btn" onclick="selectCity(34.0837, 74.7973, 'Srinagar', 'Jammu and Kashmir')">Srinagar</button>
       <button class="chip-btn" onclick="selectCity(19.0760, 72.8777, 'Mumbai', 'Maharashtra')">Mumbai</button>
       <button class="chip-btn" onclick="selectCity(26.1445, 91.7362, 'Guwahati', 'Assam')">Guwahati</button>
+      <button class="chip-btn" onclick="selectCity(10.5667, 72.6417, 'Kavaratti', 'Lakshadweep')">Lakshadweep</button>
     </div>
 
     <div id="detail">
@@ -717,12 +718,13 @@ async function loadStateAverages() {
     style: feature => {
       const sName = feature.properties.name;
       const avgT = stateAvgMap[sName] ?? roundVal(seasonalClimo(turf.centroid(feature).geometry.coordinates[1], dayOfYear(new Date())));
+      const isIslandUT = sName === "Lakshadweep" || sName === "Andaman and Nicobar Islands";
       return {
         fillColor: getTempColor(avgT),
-        weight: 1.2,
+        weight: isIslandUT ? 1.8 : 1.2,
         opacity: 1,
-        color: "#1e293b",
-        fillOpacity: 0.78,
+        color: isIslandUT ? "#93c5fd" : "#1e293b",
+        fillOpacity: 0.82,
       };
     },
     onEachFeature: (feature, layer) => {
