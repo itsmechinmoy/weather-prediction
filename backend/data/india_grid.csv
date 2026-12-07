@@ -1,5 +1,4 @@
 lat,lon,state
-8.0,93.5,Andaman and Nicobar
 8.5,77.0,Kerala
 8.5,77.5,Tamil Nadu
 8.5,78.0,Tamil Nadu
@@ -49,7 +48,6 @@ lat,lon,state
 12.0,78.5,Tamil Nadu
 12.0,79.0,Tamil Nadu
 12.0,79.5,Tamil Nadu
-12.0,93.0,Andaman and Nicobar
 12.5,75.0,Kerala
 12.5,75.5,Karnataka
 12.5,76.0,Karnataka
@@ -83,7 +81,7 @@ lat,lon,state
 13.5,79.0,Andhra Pradesh
 13.5,79.5,Andhra Pradesh
 13.5,80.0,Andhra Pradesh
-13.5,93.0,Andaman and Nicobar
+13.5,93.0,Andaman and Nicobar Islands
 14.0,75.0,Karnataka
 14.0,75.5,Karnataka
 14.0,76.0,Karnataka
@@ -125,7 +123,7 @@ lat,lon,state
 15.5,75.5,Karnataka
 15.5,76.0,Karnataka
 15.5,76.5,Karnataka
-15.5,77.0,Andhra Pradesh
+15.5,77.0,Karnataka
 15.5,77.5,Andhra Pradesh
 15.5,78.0,Andhra Pradesh
 15.5,78.5,Andhra Pradesh
@@ -141,7 +139,7 @@ lat,lon,state
 16.0,76.5,Karnataka
 16.0,77.0,Karnataka
 16.0,77.5,Karnataka
-16.0,78.0,Andhra Pradesh
+16.0,78.0,Telangana
 16.0,78.5,Andhra Pradesh
 16.0,79.0,Andhra Pradesh
 16.0,79.5,Andhra Pradesh
@@ -156,10 +154,10 @@ lat,lon,state
 16.5,76.0,Karnataka
 16.5,76.5,Karnataka
 16.5,77.0,Karnataka
-16.5,77.5,Andhra Pradesh
-16.5,78.0,Andhra Pradesh
-16.5,78.5,Andhra Pradesh
-16.5,79.0,Andhra Pradesh
+16.5,77.5,Telangana
+16.5,78.0,Telangana
+16.5,78.5,Telangana
+16.5,79.0,Telangana
 16.5,79.5,Andhra Pradesh
 16.5,80.0,Andhra Pradesh
 16.5,80.5,Andhra Pradesh
@@ -174,12 +172,12 @@ lat,lon,state
 17.0,76.0,Karnataka
 17.0,76.5,Karnataka
 17.0,77.0,Karnataka
-17.0,77.5,Andhra Pradesh
-17.0,78.0,Andhra Pradesh
-17.0,78.5,Andhra Pradesh
-17.0,79.0,Andhra Pradesh
-17.0,79.5,Andhra Pradesh
-17.0,80.0,Andhra Pradesh
+17.0,77.5,Telangana
+17.0,78.0,Telangana
+17.0,78.5,Telangana
+17.0,79.0,Telangana
+17.0,79.5,Telangana
+17.0,80.0,Telangana
 17.0,80.5,Andhra Pradesh
 17.0,81.0,Andhra Pradesh
 17.0,81.5,Andhra Pradesh
@@ -193,13 +191,13 @@ lat,lon,state
 17.5,76.5,Karnataka
 17.5,77.0,Karnataka
 17.5,77.5,Karnataka
-17.5,78.0,Andhra Pradesh
-17.5,78.5,Andhra Pradesh
-17.5,79.0,Andhra Pradesh
-17.5,79.5,Andhra Pradesh
-17.5,80.0,Andhra Pradesh
-17.5,80.5,Andhra Pradesh
-17.5,81.0,Andhra Pradesh
+17.5,78.0,Telangana
+17.5,78.5,Telangana
+17.5,79.0,Telangana
+17.5,79.5,Telangana
+17.5,80.0,Telangana
+17.5,80.5,Telangana
+17.5,81.0,Telangana
 17.5,81.5,Andhra Pradesh
 17.5,82.0,Andhra Pradesh
 17.5,82.5,Andhra Pradesh
@@ -213,14 +211,14 @@ lat,lon,state
 18.0,76.5,Maharashtra
 18.0,77.0,Karnataka
 18.0,77.5,Karnataka
-18.0,78.0,Andhra Pradesh
-18.0,78.5,Andhra Pradesh
-18.0,79.0,Andhra Pradesh
-18.0,79.5,Andhra Pradesh
-18.0,80.0,Andhra Pradesh
-18.0,80.5,Andhra Pradesh
+18.0,78.0,Telangana
+18.0,78.5,Telangana
+18.0,79.0,Telangana
+18.0,79.5,Telangana
+18.0,80.0,Telangana
+18.0,80.5,Telangana
 18.0,81.0,Chhattisgarh
-18.0,81.5,Orissa
+18.0,81.5,Odisha
 18.0,82.0,Andhra Pradesh
 18.0,82.5,Andhra Pradesh
 18.0,83.0,Andhra Pradesh
@@ -235,19 +233,20 @@ lat,lon,state
 18.5,76.5,Maharashtra
 18.5,77.0,Maharashtra
 18.5,77.5,Maharashtra
-18.5,78.0,Andhra Pradesh
-18.5,78.5,Andhra Pradesh
-18.5,79.0,Andhra Pradesh
-18.5,79.5,Andhra Pradesh
-18.5,80.0,Andhra Pradesh
-18.5,80.5,Andhra Pradesh
+18.5,78.0,Telangana
+18.5,78.5,Telangana
+18.5,79.0,Telangana
+18.5,79.5,Telangana
+18.5,80.0,Telangana
+18.5,80.5,Telangana
 18.5,81.0,Chhattisgarh
 18.5,81.5,Chhattisgarh
-18.5,82.0,Orissa
+18.5,82.0,Odisha
 18.5,82.5,Andhra Pradesh
-18.5,83.0,Orissa
+18.5,83.0,Odisha
 18.5,83.5,Andhra Pradesh
 18.5,84.0,Andhra Pradesh
+19.0,73.0,Maharashtra
 19.0,73.5,Maharashtra
 19.0,74.0,Maharashtra
 19.0,74.5,Maharashtra
@@ -257,19 +256,19 @@ lat,lon,state
 19.0,76.5,Maharashtra
 19.0,77.0,Maharashtra
 19.0,77.5,Maharashtra
-19.0,78.0,Andhra Pradesh
-19.0,78.5,Andhra Pradesh
-19.0,79.0,Andhra Pradesh
-19.0,79.5,Andhra Pradesh
+19.0,78.0,Telangana
+19.0,78.5,Telangana
+19.0,79.0,Telangana
+19.0,79.5,Telangana
 19.0,80.0,Maharashtra
 19.0,80.5,Chhattisgarh
 19.0,81.0,Chhattisgarh
 19.0,81.5,Chhattisgarh
 19.0,82.0,Chhattisgarh
-19.0,82.5,Orissa
-19.0,83.0,Orissa
+19.0,82.5,Odisha
+19.0,83.0,Odisha
 19.0,83.5,Andhra Pradesh
-19.0,84.0,Orissa
+19.0,84.0,Odisha
 19.0,84.5,Andhra Pradesh
 19.5,73.0,Maharashtra
 19.5,73.5,Maharashtra
@@ -282,20 +281,20 @@ lat,lon,state
 19.5,77.0,Maharashtra
 19.5,77.5,Maharashtra
 19.5,78.0,Maharashtra
-19.5,78.5,Andhra Pradesh
-19.5,79.0,Andhra Pradesh
-19.5,79.5,Andhra Pradesh
+19.5,78.5,Telangana
+19.5,79.0,Telangana
+19.5,79.5,Telangana
 19.5,80.0,Maharashtra
 19.5,80.5,Maharashtra
 19.5,81.0,Chhattisgarh
 19.5,81.5,Chhattisgarh
 19.5,82.0,Chhattisgarh
-19.5,82.5,Orissa
-19.5,83.0,Orissa
-19.5,83.5,Orissa
-19.5,84.0,Orissa
-19.5,84.5,Orissa
-19.5,85.0,Orissa
+19.5,82.5,Odisha
+19.5,83.0,Odisha
+19.5,83.5,Odisha
+19.5,84.0,Odisha
+19.5,84.5,Odisha
+19.5,85.0,Odisha
 20.0,73.0,Maharashtra
 20.0,73.5,Maharashtra
 20.0,74.0,Maharashtra
@@ -314,15 +313,15 @@ lat,lon,state
 20.0,80.5,Maharashtra
 20.0,81.0,Chhattisgarh
 20.0,81.5,Chhattisgarh
-20.0,82.0,Orissa
+20.0,82.0,Odisha
 20.0,82.5,Chhattisgarh
-20.0,83.0,Orissa
-20.0,83.5,Orissa
-20.0,84.0,Orissa
-20.0,84.5,Orissa
-20.0,85.0,Orissa
-20.0,85.5,Orissa
-20.0,86.0,Orissa
+20.0,83.0,Odisha
+20.0,83.5,Odisha
+20.0,84.0,Odisha
+20.0,84.5,Odisha
+20.0,85.0,Odisha
+20.0,85.5,Odisha
+20.0,86.0,Odisha
 20.5,73.0,Gujarat
 20.5,73.5,Maharashtra
 20.5,74.0,Maharashtra
@@ -342,15 +341,15 @@ lat,lon,state
 20.5,81.0,Chhattisgarh
 20.5,81.5,Chhattisgarh
 20.5,82.0,Chhattisgarh
-20.5,82.5,Orissa
-20.5,83.0,Orissa
-20.5,83.5,Orissa
-20.5,84.0,Orissa
-20.5,84.5,Orissa
-20.5,85.0,Orissa
-20.5,85.5,Orissa
-20.5,86.0,Orissa
-20.5,86.5,Orissa
+20.5,82.5,Odisha
+20.5,83.0,Odisha
+20.5,83.5,Odisha
+20.5,84.0,Odisha
+20.5,84.5,Odisha
+20.5,85.0,Odisha
+20.5,85.5,Odisha
+20.5,86.0,Odisha
+20.5,86.5,Odisha
 21.0,70.5,Gujarat
 21.0,71.0,Gujarat
 21.0,71.5,Gujarat
@@ -374,14 +373,14 @@ lat,lon,state
 21.0,81.5,Chhattisgarh
 21.0,82.0,Chhattisgarh
 21.0,82.5,Chhattisgarh
-21.0,83.0,Orissa
-21.0,83.5,Orissa
-21.0,84.0,Orissa
-21.0,84.5,Orissa
-21.0,85.0,Orissa
-21.0,85.5,Orissa
-21.0,86.0,Orissa
-21.0,86.5,Orissa
+21.0,83.0,Odisha
+21.0,83.5,Odisha
+21.0,84.0,Odisha
+21.0,84.5,Odisha
+21.0,85.0,Odisha
+21.0,85.5,Odisha
+21.0,86.0,Odisha
+21.0,86.5,Odisha
 21.5,70.0,Gujarat
 21.5,70.5,Gujarat
 21.5,71.0,Gujarat
@@ -408,14 +407,14 @@ lat,lon,state
 21.5,82.0,Chhattisgarh
 21.5,82.5,Chhattisgarh
 21.5,83.0,Chhattisgarh
-21.5,83.5,Orissa
-21.5,84.0,Orissa
-21.5,84.5,Orissa
-21.5,85.0,Orissa
-21.5,85.5,Orissa
-21.5,86.0,Orissa
-21.5,86.5,Orissa
-21.5,87.0,Orissa
+21.5,83.5,Odisha
+21.5,84.0,Odisha
+21.5,84.5,Odisha
+21.5,85.0,Odisha
+21.5,85.5,Odisha
+21.5,86.0,Odisha
+21.5,86.5,Odisha
+21.5,87.0,Odisha
 22.0,69.5,Gujarat
 22.0,70.0,Gujarat
 22.0,70.5,Gujarat
@@ -444,18 +443,17 @@ lat,lon,state
 22.0,82.5,Chhattisgarh
 22.0,83.0,Chhattisgarh
 22.0,83.5,Chhattisgarh
-22.0,84.0,Orissa
-22.0,84.5,Orissa
-22.0,85.0,Orissa
-22.0,85.5,Orissa
-22.0,86.0,Orissa
-22.0,86.5,Orissa
-22.0,87.0,Orissa
+22.0,84.0,Odisha
+22.0,84.5,Odisha
+22.0,85.0,Odisha
+22.0,85.5,Odisha
+22.0,86.0,Odisha
+22.0,86.5,Odisha
+22.0,87.0,Odisha
 22.0,87.5,West Bengal
 22.0,88.0,West Bengal
 22.0,88.5,West Bengal
 22.0,89.0,West Bengal
-22.0,93.0,Mizoram
 22.5,70.0,Gujarat
 22.5,70.5,Gujarat
 22.5,71.0,Gujarat
@@ -479,16 +477,16 @@ lat,lon,state
 22.5,80.0,Madhya Pradesh
 22.5,80.5,Madhya Pradesh
 22.5,81.0,Madhya Pradesh
-22.5,81.5,Chhattisgarh
+22.5,81.5,Madhya Pradesh
 22.5,82.0,Chhattisgarh
 22.5,82.5,Chhattisgarh
 22.5,83.0,Chhattisgarh
 22.5,83.5,Chhattisgarh
-22.5,84.0,Orissa
+22.5,84.0,Chhattisgarh
 22.5,84.5,Jharkhand
 22.5,85.0,Jharkhand
 22.5,85.5,Jharkhand
-22.5,86.0,Orissa
+22.5,86.0,Odisha
 22.5,86.5,Jharkhand
 22.5,87.0,West Bengal
 22.5,87.5,West Bengal
@@ -498,7 +496,6 @@ lat,lon,state
 23.0,69.0,Gujarat
 23.0,69.5,Gujarat
 23.0,70.0,Gujarat
-23.0,70.5,Gujarat
 23.0,71.0,Gujarat
 23.0,71.5,Gujarat
 23.0,72.0,Gujarat
@@ -594,8 +591,8 @@ lat,lon,state
 24.0,74.0,Rajasthan
 24.0,74.5,Rajasthan
 24.0,75.0,Madhya Pradesh
-24.0,75.5,Rajasthan
-24.0,76.0,Madhya Pradesh
+24.0,75.5,Madhya Pradesh
+24.0,76.0,Rajasthan
 24.0,76.5,Madhya Pradesh
 24.0,77.0,Madhya Pradesh
 24.0,77.5,Madhya Pradesh
@@ -627,6 +624,7 @@ lat,lon,state
 24.0,93.0,Mizoram
 24.0,93.5,Manipur
 24.0,94.0,Manipur
+24.5,71.0,Gujarat
 24.5,71.5,Gujarat
 24.5,72.0,Gujarat
 24.5,72.5,Rajasthan
@@ -739,7 +737,7 @@ lat,lon,state
 25.5,86.5,Bihar
 25.5,87.0,Bihar
 25.5,87.5,Bihar
-25.5,88.0,Bihar
+25.5,88.0,West Bengal
 25.5,88.5,West Bengal
 25.5,90.0,Meghalaya
 25.5,90.5,Meghalaya
@@ -788,7 +786,7 @@ lat,lon,state
 26.0,87.5,Bihar
 26.0,88.0,West Bengal
 26.0,90.0,Assam
-26.0,90.5,Meghalaya
+26.0,90.5,Assam
 26.0,91.0,Assam
 26.0,91.5,Assam
 26.0,92.0,Meghalaya
@@ -987,8 +985,8 @@ lat,lon,state
 29.0,78.0,Uttar Pradesh
 29.0,78.5,Uttar Pradesh
 29.0,79.0,Uttar Pradesh
-29.0,79.5,Uttaranchal
-29.0,80.0,Uttaranchal
+29.0,79.5,Uttarakhand
+29.0,80.0,Uttarakhand
 29.0,94.5,Arunachal Pradesh
 29.0,95.0,Arunachal Pradesh
 29.0,95.5,Arunachal Pradesh
@@ -1004,9 +1002,9 @@ lat,lon,state
 29.5,77.5,Uttar Pradesh
 29.5,78.0,Uttar Pradesh
 29.5,78.5,Uttar Pradesh
-29.5,79.0,Uttaranchal
-29.5,79.5,Uttaranchal
-29.5,80.0,Uttaranchal
+29.5,79.0,Uttarakhand
+29.5,79.5,Uttarakhand
+29.5,80.0,Uttarakhand
 30.0,74.0,Punjab
 30.0,74.5,Punjab
 30.0,75.0,Punjab
@@ -1015,12 +1013,12 @@ lat,lon,state
 30.0,76.5,Haryana
 30.0,77.0,Haryana
 30.0,77.5,Uttar Pradesh
-30.0,78.0,Uttaranchal
-30.0,78.5,Uttaranchal
-30.0,79.0,Uttaranchal
-30.0,79.5,Uttaranchal
-30.0,80.0,Uttaranchal
-30.0,80.5,Uttaranchal
+30.0,78.0,Uttarakhand
+30.0,78.5,Uttarakhand
+30.0,79.0,Uttarakhand
+30.0,79.5,Uttarakhand
+30.0,80.0,Uttarakhand
+30.0,80.5,Uttarakhand
 30.5,74.0,Punjab
 30.5,74.5,Punjab
 30.5,75.0,Punjab
@@ -1029,21 +1027,21 @@ lat,lon,state
 30.5,76.5,Punjab
 30.5,77.0,Haryana
 30.5,77.5,Himachal Pradesh
-30.5,78.0,Uttaranchal
-30.5,78.5,Uttaranchal
-30.5,79.0,Uttaranchal
-30.5,79.5,Uttaranchal
-30.5,80.0,Uttaranchal
+30.5,78.0,Uttarakhand
+30.5,78.5,Uttarakhand
+30.5,79.0,Uttarakhand
+30.5,79.5,Uttarakhand
+30.5,80.0,Uttarakhand
 31.0,75.0,Punjab
 31.0,75.5,Punjab
 31.0,76.0,Punjab
 31.0,76.5,Punjab
 31.0,77.0,Himachal Pradesh
 31.0,77.5,Himachal Pradesh
-31.0,78.0,Uttaranchal
-31.0,78.5,Uttaranchal
-31.0,79.0,Uttaranchal
-31.0,79.5,Uttaranchal
+31.0,78.0,Uttarakhand
+31.0,78.5,Uttarakhand
+31.0,79.0,Uttarakhand
+31.0,79.5,Uttarakhand
 31.5,75.0,Punjab
 31.5,75.5,Punjab
 31.5,76.0,Punjab
@@ -1067,44 +1065,90 @@ lat,lon,state
 32.5,77.0,Himachal Pradesh
 32.5,77.5,Himachal Pradesh
 32.5,78.0,Himachal Pradesh
-32.5,79.0,Jammu and Kashmir
+32.5,79.0,Ladakh
+33.0,74.0,Jammu and Kashmir
 33.0,74.5,Jammu and Kashmir
 33.0,75.0,Jammu and Kashmir
 33.0,75.5,Jammu and Kashmir
 33.0,76.0,Jammu and Kashmir
 33.0,76.5,Himachal Pradesh
-33.0,77.0,Jammu and Kashmir
-33.0,77.5,Jammu and Kashmir
-33.0,78.0,Jammu and Kashmir
-33.0,78.5,Jammu and Kashmir
-33.0,79.0,Jammu and Kashmir
+33.0,77.0,Ladakh
+33.0,77.5,Ladakh
+33.0,78.0,Ladakh
+33.0,78.5,Ladakh
+33.0,79.0,Ladakh
+33.5,74.0,Jammu and Kashmir
 33.5,74.5,Jammu and Kashmir
 33.5,75.0,Jammu and Kashmir
 33.5,75.5,Jammu and Kashmir
 33.5,76.0,Jammu and Kashmir
 33.5,76.5,Jammu and Kashmir
-33.5,77.0,Jammu and Kashmir
-33.5,77.5,Jammu and Kashmir
-33.5,78.0,Jammu and Kashmir
-33.5,78.5,Jammu and Kashmir
+33.5,77.0,Ladakh
+33.5,77.5,Ladakh
+33.5,78.0,Ladakh
+33.5,78.5,Ladakh
+34.0,74.0,Jammu and Kashmir
 34.0,74.5,Jammu and Kashmir
 34.0,75.0,Jammu and Kashmir
 34.0,75.5,Jammu and Kashmir
-34.0,76.0,Jammu and Kashmir
-34.0,76.5,Jammu and Kashmir
-34.0,77.0,Jammu and Kashmir
-34.0,77.5,Jammu and Kashmir
-34.0,78.0,Jammu and Kashmir
-34.0,78.5,Jammu and Kashmir
+34.0,76.0,Ladakh
+34.0,76.5,Ladakh
+34.0,77.0,Ladakh
+34.0,77.5,Ladakh
+34.0,78.0,Ladakh
+34.0,78.5,Ladakh
+34.5,73.5,Jammu and Kashmir
 34.5,74.0,Jammu and Kashmir
 34.5,74.5,Jammu and Kashmir
 34.5,75.0,Jammu and Kashmir
-34.5,75.5,Jammu and Kashmir
-34.5,76.0,Jammu and Kashmir
-34.5,76.5,Jammu and Kashmir
-34.5,77.0,Jammu and Kashmir
-34.5,77.5,Jammu and Kashmir
-34.5,78.0,Jammu and Kashmir
-34.5,78.5,Jammu and Kashmir
-35.0,77.5,Jammu and Kashmir
-35.0,78.0,Jammu and Kashmir
+34.5,75.5,Ladakh
+34.5,76.0,Ladakh
+34.5,76.5,Ladakh
+34.5,77.0,Ladakh
+34.5,77.5,Ladakh
+34.5,78.0,Ladakh
+34.5,78.5,Ladakh
+34.5,79.0,Ladakh
+34.5,79.5,Ladakh
+35.0,74.5,Jammu and Kashmir
+35.0,75.0,Ladakh
+35.0,75.5,Ladakh
+35.0,76.0,Ladakh
+35.0,76.5,Ladakh
+35.0,77.0,Ladakh
+35.0,77.5,Ladakh
+35.0,78.0,Ladakh
+35.0,78.5,Ladakh
+35.0,79.0,Ladakh
+35.0,79.5,Ladakh
+35.0,80.0,Ladakh
+35.5,74.0,Ladakh
+35.5,74.5,Ladakh
+35.5,75.0,Ladakh
+35.5,75.5,Ladakh
+35.5,76.0,Ladakh
+35.5,76.5,Ladakh
+35.5,77.0,Ladakh
+35.5,78.0,Ladakh
+35.5,78.5,Ladakh
+35.5,79.0,Ladakh
+35.5,79.5,Ladakh
+35.5,80.0,Ladakh
+36.0,73.0,Ladakh
+36.0,73.5,Ladakh
+36.0,74.0,Ladakh
+36.0,74.5,Ladakh
+36.0,75.0,Ladakh
+36.0,75.5,Ladakh
+36.0,76.0,Ladakh
+36.0,76.5,Ladakh
+36.5,73.5,Ladakh
+36.5,74.0,Ladakh
+36.5,74.5,Ladakh
+36.5,75.0,Ladakh
+36.5,75.5,Ladakh
+20.2,73.09,Dadra and Nagar Haveli and Daman and Diu
+10.91,79.81,Puducherry
+8.27,73.04,Lakshadweep
+28.65,77.13,Delhi
+30.73,76.79,Chandigarh
